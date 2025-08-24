@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Vishal Manufacturing Unit | Water Supply Brand</title>
+	<meta name="description" content="Vishal Manufacturing Unit - Reliable water supply solutions for industries and communities." />
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+	<header class="site-header">
+		<div class="container">
+			<div class="branding">
+				<img src="/logo.svg" alt="Vishal Manufacturing Unit" class="logo"/>
+				<h1>Vishal Manufacturing Unit</h1>
+				<p class="tagline">Trusted Water Supply Brand</p>
+			</div>
+			<nav class="nav">
+				<a href="#solutions">Solutions</a>
+				<a href="#about">About</a>
+				<a href="#contact">Contact</a>
+			</nav>
+		</div>
+	</header>
+
+	<section class="hero">
+		<div class="container">
+			<h2>Pure. Reliable. On Time.</h2>
+			<p>Industrial-grade water supply and distribution solutions tailored to your needs.</p>
+			<a class="cta" href="#contact">Get a Quote</a>
+		</div>
+	</section>
+
+	<section id="solutions" class="section">
+		<div class="container grid">
+			<div class="card">
+				<h3>Bulk Water Delivery</h3>
+				<p>Safe and timely delivery for construction, manufacturing, and municipal needs.</p>
+			</div>
+			<div class="card">
+				<h3>Storage & Tanks</h3>
+				<p>High-capacity storage solutions with installation and maintenance services.</p>
+			</div>
+			<div class="card">
+				<h3>Quality Assurance</h3>
+				<p>Rigorous testing and monitoring for consistent water quality.</p>
+			</div>
+		</div>
+	</section>
+
+	<section id="about" class="section alt">
+		<div class="container">
+			<h2>About Us</h2>
+			<p>We are a dedicated water supply brand serving industrial and community needs with reliability and quality at the core. Our fleet, infrastructure, and experienced team ensure seamless delivery and support.</p>
+		</div>
+	</section>
+
+	<section id="contact" class="section">
+		<div class="container">
+			<h2>Contact Us</h2>
+			<p>Tell us about your requirements. We will respond within 1 business day.</p>
+			<form id="contact-form" class="form">
+				<div class="grid two">
+					<label>
+						<span>Name</span>
+						<input type="text" name="name" required minlength="2" />
+					</label>
+					<label>
+						<span>Email</span>
+						<input type="email" name="email" required />
+					</label>
+					<label>
+						<span>Phone</span>
+						<input type="tel" name="phone" placeholder="+91 98765 43210" />
+					</label>
+					<label>
+						<span>Company</span>
+						<input type="text" name="company" />
+					</label>
+				</div>
+				<label>
+					<span>Message</span>
+					<textarea name="message" required minlength="5" rows="5" placeholder="Share your needs: volume, frequency, location..."></textarea>
+				</label>
+				<div class="form-actions">
+					<button type="submit">Submit</button>
+					<p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+				</div>
+			</form>
+		</div>
+	</section>
+
+	<footer class="site-footer">
+		<div class="container">
+			<p>© <span id="year"></span> Vishal Manufacturing Unit. All rights reserved.</p>
+		</div>
+	</footer>
+
+	<script src="/main.js"></script>
+</body>
+</html>
